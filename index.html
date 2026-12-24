@@ -1,0 +1,38 @@
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tv Hub</title>
+<style>
+body { font-family: sans-serif; text-align: center; padding: 50px; }
+input { padding: 10px; font-size: 16px; margin-bottom: 10px; }
+button { padding: 10px 20px; font-size: 16px; }
+#content { display: none; margin-top: 20px; }
+</style>
+</head>
+<body>
+
+<h2>ভিডিয়ো পোর্টাল</h2>
+<input type="password" id="passInput" placeholder="পাসওয়ার্ড লিখুন">
+<br>
+<button onclick="checkPassword()">প্রবেশ করুন</button>
+
+<div id="content">
+<h3> ভিডিয়ো দেখার জন্য নিচে ক্লিক করুন:</h3>
+<!-- এখানে আপনার ভিডিয়ো লিঙ্ক বা এমবেড কোড দিন -->
+</div>
+
+<script>
+function checkPassword() {
+  var password = document.getElementById("passInput").value;
+  if (password == "1234") {
+    document.getElementById("content").style.display = "block";
+  } else {
+    alert("ভুল পাসওয়ার্ড!");
+  }
+}
+</script>
+</body>
+</html>
+
+সবশেষে নিচে 'Commit changes' বাটনে ট্যাপ করলেই ফাইলটি তৈরি হয়ে যাবে এবং কিছুক্ষণ পর সাইটটিতে ভিডিওটি চলে আসবে।
